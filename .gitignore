@@ -15,6 +15,19 @@ target/
 .idea/
 *.iml
 
+# Ignorar o arquivo de configuracao do Maven
+pom.xml
+
+# Ignorar pastas de compilacao
+target/
+
+# Ignorar arquivos de configuracao de IDEs (Eclipse, IntelliJ, VS Code)
+.idea/
+*.iml
+.settings/
+.classpath
+.project
+
 
 
 ### Eclipse ###
